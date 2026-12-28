@@ -1,0 +1,22 @@
+# Local database
+**/data/
+*.db
+*.mv.db
+*.trace.db
+
+# Flutter
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Android
+**/.gradle/
+**/local.properties
+
+# Java
+**/target/
+
+# IDE
+**/.idea/workspace.xml
+**/*.iml
